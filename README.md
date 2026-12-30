@@ -9,7 +9,7 @@ SpaceSync helps teams find meeting rooms, request reservations, manage approvals
 **Repository:** [rizkymutia/Sistem-Booking-Ruangan](https://github.com/rizkymutia/Sistem-Booking-Ruangan)  
 **Author:** [Muhammad Rizky Mutia Akbar](https://github.com/rizkymutia)
 
-> **Demo status:** A public hosted demo has not been published in this README. The application can be run locally using the instructions below.
+> **Live demo:** https://sistem-booking-ruangan-demo.vercel.app/ - uses sample data. The application can also be run locally using the instructions below.
 
 ## Features
 
